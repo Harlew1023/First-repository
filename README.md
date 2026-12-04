@@ -5,3 +5,4 @@ Another new line
 Alice was here
 Alice was here 2
 Alice was here 3
+Carol's suggestion
